@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.landing-page, .background-image {
+    background-image: url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: white;
+}
+
+.about-us {
+    padding: 30px;
+    line-height: 1.8;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
